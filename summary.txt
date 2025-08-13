@@ -1,0 +1,11 @@
+--- Final Summary Report ---
+Total wall-clock time taken: 32.56 seconds
+
+Total unique claims processed: 1727
+  - Approved: 1180
+  - Rejected: 85
+  - Escalated (max retries): 462
+
+Total suspicious claims detected: 0
+Total amount paid (approved claims): ₹140,700,406.00
+Average processing attempts per claim: 39.43
